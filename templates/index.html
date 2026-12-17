@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeDrop | Blood Donation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #fffafa;
+            color: #333;
+        }
+
+        header {
+            background: #c90024;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-weight: bold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 20px;
+            background: linear-gradient(135deg, #fff0f1, #ffffff);
+        }
+
+        .hero h1 {
+            color: #c90024;
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 28px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #c90024;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 5px;
+        }
+
+        .section {
+            padding: 45px 7%;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #c90024;
+            margin-bottom: 25px;
+        }
+
+        .groups {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 15px;
+        }
+
+        .group {
+            background: white;
+            border: 1px solid #ffd0d6;
+            border-radius: 10px;
+            padding: 22px;
+            box-shadow: 0 3px 10px #00000010;
+        }
+
+        .group h3 {
+            color: #c90024;
+            font-size: 25px;
+        }
+
+        .group p {
+            margin-top: 8px;
+        }
+
+        footer {
+            background: #8f001b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">❤️ LifeDrop</div>
+    <nav>
+        <a href="/">Home</a>
+        <a href="#groups">Blood Groups</a>
+        <a href="#about">About</a>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Donate Blood, Save Lives</h1>
+    <p>Your one donation can give someone another chance at life.</p>
+    <a href="/register" class="btn">Become a Donor</a>
+    <a href="/find-donors" class="btn">Find Blood Donors</a>
+</section>
+
+<section class="section" id="groups">
+    <h2>Explore Blood Groups</h2>
+    <div class="groups">
+        <div class="group"><h3>A+</h3><p>Donors: 0</p></div>
+        <div class="group"><h3>A−</h3><p>Donors: 0</p></div>
+        <div class="group"><h3>B+</h3><p>Donors: 0</p></div>
+        <div class="group"><h3>B−</h3><p>Donors: 0</p></div>
+        <div class="group"><h3>O+</h3><p>Donors: 0</p></div>
+        <div class="group"><h3>O−</h3><p>Donors: 0</p></div>
+        <div class="group"><h3>AB+</h3><p>Donors: 0</p></div>
+        <div class="group"><h3>AB−</h3><p>Donors: 0</p></div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2>About LifeDrop</h2>
+    <p>LifeDrop connects blood donors and people who need blood across Karnataka.</p>
+</section>
+
+<footer>
+    <p>❤️ LifeDrop - Every Drop Counts</p>
+    <p>Blood donation awareness and donor connection platform</p>
+</footer>
+
+</body>
+</html>
